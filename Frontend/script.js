@@ -1,6 +1,10 @@
+const table = document.getElementById('orderTable');
+const form = document.getElementById('orderForm');
+
 let editId = null;
 
 const DefualtOrder = [
+    {
         Id: 1001,
         customer: "Arad",
         product: "Laptop",
