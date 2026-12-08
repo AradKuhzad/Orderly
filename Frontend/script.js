@@ -1,3 +1,9 @@
+        Id: 1001,
+        customer: "Arad",
+        product: "Laptop",
+        quantity: 1,
+        price: "1000$",
+        status: "Processing",
         date: "24-12-2024"
     }
 ];
