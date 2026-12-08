@@ -112,3 +112,7 @@ tr {
     display: table-row;
 }
 
+th, td {
+    display: table-cell;
+    border: 1px solid #ccc;
+    padding: 10px;
