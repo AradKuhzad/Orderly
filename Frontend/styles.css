@@ -44,3 +44,18 @@ input, select, button {
   border: 1px solid #ccc;
   border-radius: 4px;
 }
+
+input {
+  min-width: 0;
+}
+
+button {
+  cursor: pointer;
+  background: #222;
+  color: white;
+  border: none;
+}
+
+button:hover {
+  background: #444;
+}
