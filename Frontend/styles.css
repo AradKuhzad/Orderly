@@ -37,3 +37,10 @@ body {
     flex-direction: row;
     gap: 8px;
     padding-bottom: 25px;
+}
+
+input, select, button {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
