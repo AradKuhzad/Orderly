@@ -1,0 +1,48 @@
+@media (max-width: 547px) {
+        body {
+        padding: 15px 10px;
+    }
+
+      #filter, #sort, #addBtn {
+        margin-right: 0;
+        width: stretch;
+        margin-bottom: 4px;
+    }
+
+    #customer,
+    #product,
+    #quantity,
+    #price,
+    #date,
+    #status {
+        width: 100%;
+        
+    }
+
+    .boxsubcan {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        gap: 5px;
+    }
+
+    #saveBtn,
+    #cancelBtn {
+        width: 100%;
+    }
+
+    th, tr, td {
+        display: flex;
+        width: 100%;
+        font-size: 15px;
+    }
+    tr {
+         overflow-x: scroll;
+    }
+
+    th {
+        border-left: none;
+        border-right: 1px solid #ccc;
+        border-bottom: 1px solid #ccc;
+    }
+}
