@@ -1,3 +1,6 @@
+let editId = null;
+
+const DefualtOrder = [
         Id: 1001,
         customer: "Arad",
         product: "Laptop",
