@@ -102,3 +102,8 @@ th,td {
 }
 */
 table {
+    width: 100%;
+    border-collapse: collapse !important;
+    border-spacing: 0;
+    border: 0;
+}
