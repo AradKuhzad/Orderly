@@ -1,0 +1,14 @@
+@media (max-width: 756px) {
+    .toolbar {
+        display: block;
+    }
+
+    #filter, #sort, #addBtn {
+        margin-right: 5px;
+    }
+
+    #search {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
