@@ -69,3 +69,12 @@ button:hover {
     padding: 15px;
     border-top-left-radius: 15px;
     border-top-right-radius: 15px;
+}
+
+#orderForm.hidden {
+    display: none;
+}
+
+#orderForm h2 {
+    width: 100%;
+}
