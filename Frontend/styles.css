@@ -107,3 +107,8 @@ table {
     border-spacing: 0;
     border: 0;
 }
+
+tr {
+    display: table-row;
+}
+
