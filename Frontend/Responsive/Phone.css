@@ -1,0 +1,18 @@
+@media (max-width: 484px) {
+    body {
+        padding: 10px 5px;
+    }
+
+        th, tr, td {
+        display: flex;
+        width: 70px;
+        flex-direction: column;
+    }
+    tr {
+         overflow-x: scroll;
+    }
+
+    th {
+        text-align: start;
+    }
+}
