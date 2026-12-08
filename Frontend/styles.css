@@ -1,0 +1,9 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(255, 252, 248);
+    margin: 0;
+    padding: 30px;
+}
