@@ -59,3 +59,13 @@ button {
 button:hover {
   background: #444;
 }
+
+#orderForm {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+    gap: 8px;
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
