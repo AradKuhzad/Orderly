@@ -78,3 +78,27 @@ button:hover {
 #orderForm h2 {
     width: 100%;
 }
+/*
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th, tr, td {
+    width: 100%;
+    font-size: 18px;
+    align-items: center; 
+    justify-content: center;
+    border-collapse: collapse;
+}
+th,td {
+    padding: 12px;
+    border-left: 1px solid #ccc;
+    padding: 10px;
+    width: 100%;
+    font-size: 16px;
+    border-collapse: collapse;
+}
+*/
+table {
