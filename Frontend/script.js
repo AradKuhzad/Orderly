@@ -30,6 +30,9 @@ async function loadOrders() {
     } catch(error) {
 
     }
+    ShowOrder();
+}
+*/
         const found = Order.customer.toLowerCase().includes(text)
         if (found && (status === "All" || Order.status === status)) {
             const row = document.createElement("tr");
