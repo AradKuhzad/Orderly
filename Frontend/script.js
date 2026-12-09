@@ -36,6 +36,9 @@ async function loadOrders() {
 
 function ShowOrder() {
     table.innerHTML = "";
+
+    let text = document.getElementById("search").value.toLowerCase();
+    let status = document.getElementById("filter").value;
     
     for (let i = 0; i < Orders.length; i++) {
 
