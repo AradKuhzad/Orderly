@@ -22,9 +22,13 @@ async function loadOrders() {
     } catch(error) {
 
     }
+        const found = Order.customer.toLowerCase().includes(text)
+        if (found && (status === "All" || Order.status === status)) {
+            const row = document.createElement("tr");
 
             row.innerHTML = `
             <td>${Order.Id}</td>
+            <td>${Order.customer}</td>
             <td>${Order.product}</td>
             <td>${Order.quantity}</td>
             <td>${Order.price}</td>
