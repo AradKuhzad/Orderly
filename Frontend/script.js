@@ -22,7 +22,10 @@ async function loadOrders() {
     } catch(error) {
 
     }
-}
+            </button> 
+            </td>
+            `;
+
             table.appendChild(row)
         }
 
