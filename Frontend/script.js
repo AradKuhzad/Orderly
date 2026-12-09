@@ -22,6 +22,9 @@ async function loadOrders() {
     } catch(error) {
 
     }
+
+            row.innerHTML = `
+            <td>${Order.Id}</td>
             <td>${Order.product}</td>
             <td>${Order.quantity}</td>
             <td>${Order.price}</td>
