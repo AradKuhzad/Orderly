@@ -36,6 +36,8 @@ async function loadOrders() {
 
 function ShowOrder() {
     table.innerHTML = "";
+    
+    for (let i = 0; i < Orders.length; i++) {
 
         const found = Order.customer.toLowerCase().includes(text)
         if (found && (status === "All" || Order.status === status)) {
