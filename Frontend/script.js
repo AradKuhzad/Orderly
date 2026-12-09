@@ -62,7 +62,7 @@ function ShowOrder() {
             </td>
             `;
 
-            table.appendChild(row)
+            table.appendChild(row);
         }
 
     }
