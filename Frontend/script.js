@@ -23,4 +23,9 @@ async function loadOrders() {
 
     }
 }
-*/
+            table.appendChild(row)
+        }
+
+    }
+}
+
