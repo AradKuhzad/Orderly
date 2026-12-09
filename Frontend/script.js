@@ -22,6 +22,10 @@ async function loadOrders() {
     } catch(error) {
 
     }
+            <td>${Order.date}</td>
+            <td>
+            <button type="button" onclick="editOrder(${Order.Id})">
+            Edit
             </button> 
             </td>
             `;
