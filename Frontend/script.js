@@ -22,6 +22,9 @@ async function loadOrders() {
     } catch(error) {
 
     }
+            <td>${Order.product}</td>
+            <td>${Order.quantity}</td>
+            <td>${Order.price}</td>
             <td>${Order.date}</td>
             <td>
             <button type="button" onclick="editOrder(${Order.Id})">
