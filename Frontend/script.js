@@ -34,6 +34,7 @@ async function loadOrders() {
 }
 */
 
+
 function ShowOrder() {
     table.innerHTML = "";
 
@@ -41,6 +42,7 @@ function ShowOrder() {
     let status = document.getElementById("filter").value;
     
     for (let i = 0; i < Orders.length; i++) {
+        const Order = Orders[i];
 
         const found = Order.customer.toLowerCase().includes(text)
         if (found && (status === "All" || Order.status === status)) {
