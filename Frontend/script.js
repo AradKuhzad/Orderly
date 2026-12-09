@@ -2,6 +2,7 @@ const table = document.getElementById('orderTable');
 const form = document.getElementById('orderForm');
 
 let editId = null;
+let Orders = [];
 
 const DefualtOrder = [
     {
@@ -14,11 +15,18 @@ const DefualtOrder = [
         date: "24-12-2024"
     }
 ];
+
 /*
 async function loadOrders() {
     try {
-        const response = await fetch("")
-
+        //const response = await fetch("")
+        if (!response.ok) {
+            throw new Error("faild tp load Orders!")
+        }
+        const data = await response.json();
+        if (!Array.isArray(data)) {
+            throw new Error("Invalid JSON format")
+        }
     } catch(error) {
 
     }
