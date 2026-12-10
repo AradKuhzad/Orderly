@@ -16,73 +16,8 @@
         </div>
     </header>
 
-        <main class="container">
-        <h1>مدیریت سفارش ها</h1>
-
-        <p class="lineb"></p>
-
-        <div class="toolbar">
-            <input type="text" id="search" placeholder="جستجو محصول">
-
-            <select id="filter">
-                <option value="All">همه</option>
-                <option value="Pending">انتظار</option>
-                <option value="Proccessing">پردازش</option>
-                <option value="Delivered">تحویل داده شده</option>
-                <option value="Cancelled">لغو شده</option>
-            </select>
-
-            <select id="sort">
-                <option value="sortedby">مرتبط سازی بر اساس</option>
-                <option value="price">قیمت</option>
-                <option value="date">تاریخ</option>
-                <option value="customer">مشتری</option>
-            </select>
-            <button id="addbtn">اضافه کردن محصول</button>
-        </div>
-
-        <form id="orderForm" class="hidden">
-            <h2 id="formTitle">اضافه کردن محصول</h2>
-
-            <input type="text" id="customer" placeholder="نام مشتری" required>
-            <input type="text" id="product" placeholder="نام محصول" required>
-            <input type="number" id="quantity" placeholder="مقدار" required>
-            <input type="number" id="price" placeholder="قیمت" required>
-            <input type="date" id="date" required>
-
-            <select id="status">
-                <option value="Pending">انتظار</option>
-                <option value="Processing">در حال پردازش</option>
-                <option value="Delivered">تحویل داده شده</option>
-                <option value="Cancled">لغو شده</option>
-            </select>
-
-            <div class="boxsubcan">
-            <button type="submit" id="saveBtn">ذخیره</button>
-            <button type="button" id="cancelBtn">لغو</button>
-            </div>
-        </form>
-
-        <table>
-            <thead>
-                <tr>
-                    <th>شناسه</th>
-                    <th>مشتری</th>
-                    <th>محصول</th>
-                    <th>مقدار</th>
-                    <th>قیمت</th>
-                    <th>وضعیت</th>
-                    <th>تاریخ</th>
-                </tr>
-                <tbody id="ordersTable"></tbody>
-            </thead>
-            
-        </table>
-
-        <p id="message"></p>
-
-    </main>
-
+    </div>
+</main>
     
     <script src="script.js"></script>
 </body>
