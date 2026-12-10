@@ -61,6 +61,10 @@ header {
     font-size: 17px;
     line-height: 1.8;
 }
+    gap: 12px;
+    margin-top: 30px;
+}
+
 
 .btn-primary {
     background-color: #222;
