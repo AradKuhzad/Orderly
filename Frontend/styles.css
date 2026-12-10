@@ -28,6 +28,12 @@ header {
     border-bottom-right-radius: 15px;
 }
 
+.brandname {
+    font-size: 28px;
+    font-weight: 900;
+}
+
+
 .btn-primary {
     background-color: #222;
     color: white;
