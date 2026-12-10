@@ -1,0 +1,94 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orderly - Order and Login managment</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="Responsive/Laptop.css">
+    <link rel="stylesheet" href="Responsive/Tablet.css">
+    <link rel="stylesheet" href="Responsive/Phone.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <div class="brandname">Orderly</div>
+            <div class="logsign-inupform">
+                <div class="nameafterslin" id="profile"></div>
+            </div>
+        </div>
+    </header>
+
+    
+
+        <main class="container">
+        <h1>Order Management</h1>
+
+        <p class="lineb"></p>
+
+        <div class="toolbar">
+            <input type="text" id="search" placeholder="Product Search...">
+
+            <select id="filter">
+                <option value="All">All</option>
+                <option value="Pending">Pending</option>
+                <option value="Processing">Processing</option>
+                <option value="Delivered">Delivered</option>
+                <option value="Cancelled">Cancelled</option>
+            </select>
+
+            <select id="sort">
+                <option value="sortedby">Sorted by</option>
+                <option value="price">Price</option>
+                <option value="date">Date</option>
+                <option value="customer">Customer</option>
+            </select>
+            <button id="addbtn">Add Product</button>
+        </div>
+
+        <form id="orderForm" class="hidden">
+            <h2 id="formTitle">Add Product</h2>
+
+            <input type="text" id="customer" placeholder="Customer name" required>
+            <input type="text" id="product" placeholder="Product name" required>
+            <input type="number" id="quantity" placeholder="quantity" required>
+            <input type="number" id="price" placeholder="Price" required>
+            <input type="date" id="date" required>
+
+            <select id="status">
+                <option value="Pending">Pending</option>
+                <option value="Processing">Processing</option>
+                <option value="Delivered">Deliverd</option>
+                <option value="Cancelled">Cancelled</option>
+            </select>
+
+            <div class="boxsubcan">
+            <button type="submit" id="saveBtn">Save</button>
+            <button type="button" id="cancelBtn">Cancel</button>
+            </div>
+        </form>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Customer</th>
+                    <th>Product</th>
+                    <th>quantity</th>
+                    <th>Price</th>
+                    <th>Status</th>
+                    <th>Date</th>
+                </tr>
+                <tbody id="ordersTable"></tbody>
+            </thead>
+            
+        </table>
+
+        <p id="message"></p>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
