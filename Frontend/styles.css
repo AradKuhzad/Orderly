@@ -6,6 +6,9 @@ body {
     background-color: rgb(255, 252, 248);
     margin: 0;
     padding: 30px;
+    padding-top: 0;
+    font-family: Arial, sans-serif;
+}
 
 .btn-primary {
     background-color: #222;
