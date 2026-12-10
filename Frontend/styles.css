@@ -51,6 +51,10 @@ header {
     font-size: 13px;
     font-weight: bold;
     letter-spacing: 2px;
+.hero h1 {
+    font-size: 38px;
+    margin: 20px 0;
+}
 
 .btn-primary {
     background-color: #222;
