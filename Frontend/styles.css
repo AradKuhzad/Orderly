@@ -20,6 +20,9 @@ header {
     position: relative;
     justify-content: space-between;
     align-items: center;
+    padding: 15px 20px 15px 20px;
+    background-color: white;
+    width: 100%;
 
 .btn-primary {
     background-color: #222;
