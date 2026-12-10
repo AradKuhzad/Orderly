@@ -25,3 +25,4 @@ CREATE TABLE IF NOT EXISTS Sessions (
     expires_at TEXT NOT NULL,
     created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
+
