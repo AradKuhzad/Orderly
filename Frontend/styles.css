@@ -33,6 +33,10 @@ header {
     font-weight: 900;
 }
 
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    text-align: center;
 
 .btn-primary {
     background-color: #222;
