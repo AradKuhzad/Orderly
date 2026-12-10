@@ -1,3 +1,6 @@
+const rd = readFileSync("./schema.sql", "utf-8");
+
+db.exec(rd);
 
 const tables = db.prepare(`
     SELECT name 
