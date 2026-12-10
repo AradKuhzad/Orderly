@@ -33,6 +33,10 @@ header {
     font-weight: 900;
 }
 
+.hero {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 80px 30px;
     background-color: white;
     border: 1px solid #ddd;
     border-radius: 15px;
