@@ -46,6 +46,12 @@ header {
     max-width: 650px;
     margin: auto;
 
+.hero-label {
+    color: #777;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
 .btn-primary {
     background-color: #222;
     color: white;
