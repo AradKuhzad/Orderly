@@ -41,16 +41,20 @@ header {
     border: 1px solid #ddd;
     border-radius: 15px;
     text-align: center;
+}
 
 .hero-content {
     max-width: 650px;
     margin: auto;
+}
 
 .hero-label {
     color: #777;
     font-size: 13px;
     font-weight: bold;
     letter-spacing: 2px;
+}
+
 .hero h1 {
     font-size: 38px;
     margin: 20px 0;
