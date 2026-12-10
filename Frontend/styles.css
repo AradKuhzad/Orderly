@@ -127,11 +127,16 @@ th, td {
 #message {
     margin-top: 20px;
 }
+#signup-form {
+    background-color: white;
+    color: #222;
+    border: 1px solid #ccc;
     border-radius: 6px;
     text-decoration: none;
     font-weight: 500;
 }
 
+#login-form {
     border-radius: 6px;
     text-decoration: none;
     font-weight: 500;
