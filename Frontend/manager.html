@@ -1,0 +1,63 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orderly - Manager page</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="Responsive/Laptop.css">
+    <link rel="stylesheet" href="Responsive/Tablet.css">
+    <link rel="stylesheet" href="Responsive/Phone.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <div class="brandname">Orderly</div>
+            <div class="logsign-inupform">
+                <div class="nameafterslin" id="profile"></div>
+            </div>
+        </div>
+    </header>
+
+<main class="container">
+    <h1>User Management</h1>
+    <hr class="lineb">
+
+    <div class="toolbar">
+        <input
+            type="text"
+            id="search"
+            placeholder="Search users..."
+        >
+
+        <select id="filter">
+            <option value="All">All Roles</option>
+            <option value="User">User</option>
+            <option value="Manager">Manager</option>
+        </select>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Username</th>
+                <th>Email</th>
+                <th>Role</th>
+                <th>Created At</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="usersTable">
+            <!-- Users will be displayed here -->
+        </tbody>
+    </table>
+
+    <p id="message"></p>
+</main>
+
+<script src="script.js"></script>
+    
+</body>
+</html>
