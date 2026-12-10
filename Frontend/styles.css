@@ -6,7 +6,17 @@ body {
     background-color: rgb(255, 252, 248);
     margin: 0;
     padding: 30px;
+
+.btn-primary {
+    background-color: #222;
+    color: white;
 }
+
+.btn-secondary {
+    border: 1px solid #ccc;
+    color: #222;
+}
+
 
 .container {
     display: flex;
