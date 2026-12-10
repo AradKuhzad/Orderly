@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+import { table } from "node:console";
 const rd = readFileSync("./schema.sql", "utf-8");
 
 db.exec(rd);
