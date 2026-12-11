@@ -173,6 +173,7 @@ footer {
     background: #222;
     color: white;
     border: none;
+    font-size: 13px;
 }
 
 .login-form {
@@ -184,12 +185,11 @@ footer {
     background: #222;
     color: white;
     border: none;
+    font-size: 13px;
 }
 
 
-button {
 
-}
 
 .login-form:hover,
 .signup-form:hover {
