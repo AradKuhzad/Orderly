@@ -40,21 +40,8 @@ header {
     font-weight: 900;
 }
 
-#signup-form {
-    background-color: white;
-    color: #222;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    text-decoration: none;
-    font-weight: 500;
-}
 
-#login-form {
-    border-radius: 6px;
-    text-decoration: none;
-    border: 1px solid transparent;
-    font-weight: 500;
-}
+
 
 input, select, button {
   padding: 10px;
@@ -177,6 +164,38 @@ footer {
     padding: 20px;
 }
 
+.signup-form {
+    text-decoration: none;
+    font-weight: 500;
+    padding: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    background: #222;
+    color: white;
+    border: none;
+}
+
+.login-form {
+    font-weight: 500;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    background: #222;
+    color: white;
+    border: none;
+}
+
+
+button {
+
+}
+
+.login-form:hover,
+.signup-form:hover {
+  background: #444;
+}
+
 
 
 @media (max-width: 500px) {
@@ -196,3 +215,5 @@ footer {
         font-size: 24px;
     }
 }
+
+
