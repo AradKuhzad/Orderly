@@ -216,18 +216,24 @@ th, td {
 }
 
 #signup-form {
-    background-color: white;
-    color: #222;
-    border: 1px solid #ccc;
+    background-color: #222;
+    color: #fff;
+    border: 1px solid transparent;
     border-radius: 6px;
     text-decoration: none;
     font-weight: 500;
+    padding: 10px;
+    font-size: 13px;
 }
 
 #login-form {
     border-radius: 6px;
     text-decoration: none;
     font-weight: 500;
+    border: 1px solid #ddd;
+    color: #222;
+    padding: 10px;
+    font-size: 13px;
 }
 
 .nameafterslin {
