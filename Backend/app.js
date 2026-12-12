@@ -3,6 +3,8 @@ import express from "express";
 const app = express();
 app.use(express.json());
 
+const scryptAsync = promisify(scrypt);
+
 app.post("/register", async (req, res) => {
     const { email, username, password } = req.body;
     if (!email || !username || !password) {
