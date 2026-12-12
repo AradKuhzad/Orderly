@@ -2,8 +2,9 @@ import { DatabaseSync } from "node:sqlite";
 const db = new DatabaseSync("./orderly.db");
 
 import { readFileSync } from "node:fs";
-import { isDeepStrictEqual } from "node:util";
-const rd = readFileSync("./schema.sql", "utf-8");
+const rd = readFileSync(path.join(__dirname, "schema.sql"),
+    "utf-8"
+);
 
 db.exec(rd);
 
