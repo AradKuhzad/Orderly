@@ -3,6 +3,8 @@ import express from "express";
 const app = express();
 app.use(express.json());
 
+app.post("/register", async (req, res) => {
+    const { email, username, password } = req.body;
     if (!email || !username || !password) {
         res.status(400).json({
             error: "Fill it!"
