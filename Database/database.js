@@ -2,6 +2,10 @@ import { DatabaseSync } from "node:sqlite";
 const db = new DatabaseSync("./orderly.db");
 
 import { readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+import path from "node:path";
+
+
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
