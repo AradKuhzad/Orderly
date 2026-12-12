@@ -3,6 +3,9 @@ import express from "express";
 const app = express();
 app.use(express.json());
 
+    if (!email || !username || !password) {
+        res.status(400).json({
+            error: "Fill it!"
         });
         return;
     }else {
