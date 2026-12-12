@@ -2,6 +2,10 @@ import { DatabaseSync } from "node:sqlite";
 const db = new DatabaseSync("./orderly.db");
 
 import { readFileSync } from "node:fs";
+const db = new DatabaseSync(path.join(__dirname, "orderly.db"));
+
+db.exec("PRAGMA foreign_keys = ON;")
+
 const rd = readFileSync(path.join(__dirname, "schema.sql"),
     "utf-8"
 );
