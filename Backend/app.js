@@ -3,7 +3,9 @@ import express from "express";
 const app = express();
 app.use(express.json());
 
-
+        const salt = randomBytes(16);
+        const hashedPassword = await scryptAsync(password, salt, 64);
+        res.status(200).json({
             message: "It work successfully"
         })
     }
