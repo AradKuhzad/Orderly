@@ -4,8 +4,10 @@ const app = express();
 app.use(express.json());
 
 
-app.get("/", (req, res) => {
-    res.send("Welcome to Orderly API");
+            message: "It work successfully"
+        })
+    }
+    
 });
 
 
