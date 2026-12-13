@@ -81,6 +81,8 @@ app.post("/login", async (req, res) => {
         const tokenHash = createHash("sha256").update(token).digest("hex");
         const expireAt = new Data(Date.now() + 14 * 24 * 60 * 60 * 1000).toISOString();
         
+    } catch (error) {
+        console.log(error)
         })
     }
     
