@@ -59,6 +59,9 @@ app.post("/login", async (req, res) => {
 
         const [saltHex, hashHex] = user.password_hash.split(":");
         const salt = Buffer.from(saltHex, "hex");
+        const inputHash = await scryptAsync(password, salt, 64);
+        const storedHash = Buffer.from(hashHex, "hex");
+        const compare = timingSafeEqual(inputHash, storedHash); 
         })
     }
     
