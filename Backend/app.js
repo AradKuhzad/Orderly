@@ -83,11 +83,12 @@ app.post("/login", async (req, res) => {
         
     } catch (error) {
         console.log(error)
+        res.status(500).json({
+            error: "Something went wrong! try again later" 
         })
     }
-    
+       
 });
-
 
 app.listen(3000, () => {
     console.log("app is running on port 3000");
