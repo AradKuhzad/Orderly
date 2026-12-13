@@ -10,15 +10,11 @@ const scryptAsync = promisify(scrypt);
 app.post("/register", async (req, res) => {
     const { email, username, password } = req.body;
     if (!email || !username || !password) {
-        res.status(400).json({
+        return res.status(400).json({
             error: "Fill it!"
         });
-        return;
-    }else {
-        const salt = randomBytes(16);
-        const hashedPassword = await scryptAsync(password, salt, 64);
-        res.status(200).json({
-            message: "It work successfully"
+    }
+  try {
         })
     }
     
