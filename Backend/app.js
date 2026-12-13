@@ -77,6 +77,8 @@ app.post("/login", async (req, res) => {
         }
 
         const { id, user_id, token_hash, expires_at } = req.body;
+        const token = randomBytes(32).toString("hex");
+        const tokenHash = createHash("sha256").update(token).digest("hex");
         })
     }
     
