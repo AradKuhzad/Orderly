@@ -48,6 +48,10 @@ app.post("/login", async (req, res) => {
         return res.status(400).json({
             error: "Fill it!"
         })
+    }
+    try {
+        const user = db.prepare(`
+            SELECT * FROM Users WHERE email= ?
         })
     }
     
