@@ -15,6 +15,8 @@ app.post("/register", async (req, res) => {
         });
     }
   try {
+    const salt = randomBytes(16);
+    const hashedPassword = await scryptAsync(password, salt, 64);
         })
     }
     
