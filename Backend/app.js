@@ -23,6 +23,9 @@ app.post("/register", async (req, res) => {
 
     db.prepare(
         "INSERT INTO Users (email, username, password_hash) VALUES (?, ?, ?)",
+    ).run(email, username, stored);
+    return res.status(201).json({
+         message: "User registered" 
         })
     }
     
