@@ -19,6 +19,10 @@ app.post("/register", async (req, res) => {
     const hashedPassword = await scryptAsync(password, salt, 64);
     const saltHex = salt.toString("hex");
     const hashHex = hashedPassword.toString("hex");
+    const stored = `${saltHex}:${hashHex}`;
+
+    db.prepare(
+        "INSERT INTO Users (email, username, password_hash) VALUES (?, ?, ?)",
         })
     }
     
