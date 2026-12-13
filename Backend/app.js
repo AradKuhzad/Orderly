@@ -52,6 +52,10 @@ app.post("/login", async (req, res) => {
     try {
         const user = db.prepare(`
             SELECT * FROM Users WHERE email= ?
+} 
+
+        const [saltHex, hashHex] = user.password_hash.split(":");
+        const salt = Buffer.from(saltHex, "hex");
         })
     }
     
