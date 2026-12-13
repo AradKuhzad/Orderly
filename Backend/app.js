@@ -29,6 +29,12 @@ app.post("/register", async (req, res) => {
         });
   } catch (error) {
     console.error(error);
+
+    if (error.code === "ERR_SQLITE_CONSTRAINT_UNIQUE") {
+        return res.status(409).json({
+            error: "Email already exists"
+        });
+    }
         })
     }
     
