@@ -62,6 +62,10 @@ app.post("/login", async (req, res) => {
         const inputHash = await scryptAsync(password, salt, 64);
         const storedHash = Buffer.from(hashHex, "hex");
         const compare = timingSafeEqual(inputHash, storedHash); 
+        if (!compare) {
+            res.status(401).json({
+                error: "Invalid email or password."
+            })
         })
     }
     
