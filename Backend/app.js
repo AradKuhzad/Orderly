@@ -66,6 +66,11 @@ app.post("/login", async (req, res) => {
             res.status(401).json({
                 error: "Invalid email or password."
             })
+            return;
+        } else {
+            res.status(200).json({
+                message: "Success!"
+            })
         })
     }
     
