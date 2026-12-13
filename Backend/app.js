@@ -26,6 +26,9 @@ app.post("/register", async (req, res) => {
     ).run(email, username, stored);
     return res.status(201).json({
          message: "User registered" 
+        });
+  } catch (error) {
+    console.error(error);
         })
     }
     
