@@ -38,6 +38,11 @@ app.post("/register", async (req, res) => {
     return res.status(500).json({
         error: "Something went wrong!"
     });
+});
+
+app.post("/login", async (req, res) => {
+    const { email, password } = req.body;
+    if (!email || !password) {
         })
     }
     
