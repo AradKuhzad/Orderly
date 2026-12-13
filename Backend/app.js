@@ -52,6 +52,9 @@ app.post("/login", async (req, res) => {
     try {
         const user = db.prepare(`
             SELECT * FROM Users WHERE email= ?
+
+            if (!user) {
+            return res.status(401).json({
 } 
 
         const [saltHex, hashHex] = user.password_hash.split(":");
