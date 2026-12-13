@@ -17,6 +17,8 @@ app.post("/register", async (req, res) => {
   try {
     const salt = randomBytes(16);
     const hashedPassword = await scryptAsync(password, salt, 64);
+    const saltHex = salt.toString("hex");
+    const hashHex = hashedPassword.toString("hex");
         })
     }
     
