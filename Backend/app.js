@@ -35,6 +35,9 @@ app.post("/register", async (req, res) => {
             error: "Email already exists"
         });
     }
+    return res.status(500).json({
+        error: "Something went wrong!"
+    });
         })
     }
     
