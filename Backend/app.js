@@ -74,6 +74,9 @@ app.post("/login", async (req, res) => {
             res.status(200).json({
                 message: "Success!"
             })
+        }
+
+        const { id, user_id, token_hash, expires_at } = req.body;
         })
     }
     
