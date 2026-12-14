@@ -100,6 +100,9 @@ function authMiddleware(req, res, next) {
         return res.status(401).json({
             error: "Unauthorized!"
         });
+        const session = db.prepare(`
+            SELECT * FROM Sessions WHERE token_hash = ?
+            `).get(tokenHash);
             if (!session) {
                 return res.status(401).json({
                     error: "Unauthorized!"
