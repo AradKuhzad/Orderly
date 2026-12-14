@@ -100,6 +100,11 @@ function authMiddleware(req, res, next) {
         return res.status(401).json({
             error: "Unauthorized!"
         });
+        }
+        const tokenValue = parts[1];
+        
+        const tokenHash = createHash("sha256").update(tokenValue).digest("hex");
+
         const session = db.prepare(`
             SELECT * FROM Sessions WHERE token_hash = ?
             `).get(tokenHash);
