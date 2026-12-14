@@ -102,6 +102,7 @@ function authMiddleware(req, res, next) {
         });
     }
         const parts = token.split(" ");
+        if (parts.length !== 2 || parts[0] !== "Bearer" || !parts[1]) {
             return res.status(401).json({
                 error: "Invalid token format!"
             })
