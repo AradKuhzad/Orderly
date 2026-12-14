@@ -100,6 +100,13 @@ function authMiddleware(req, res, next) {
         return res.status(401).json({
             error: "Unauthorized!"
         });
+                    SELECT id, username, email, role FROM Users WHERE id = ?
+                    `).get(session.user_id);
+                    if (!user) {
+                        return res.status(401).json({
+                            error: "Unauthorized!"
+                        })
+                    }
             next();
 };
 
