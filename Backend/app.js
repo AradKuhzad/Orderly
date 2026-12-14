@@ -95,6 +95,11 @@ app.post("/login", async (req, res) => {
 
 
 function authMiddleware(req, res, next) {
+    const token = req.headers.authorization;
+    if (!token) {
+        return res.status(401).json({
+            error: "Unauthorized!"
+        });
 
 app.listen(3000, () => {
     console.log("app is running on port 3000");
