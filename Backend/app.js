@@ -79,6 +79,10 @@ app.post("/login", async (req, res) => {
         db.prepare(`
             INSERT INTO Sessions (id, user_id, token_hash, expires_at) VALUES (?, ?, ?, ?)
             `).run(sessionId, user.id, tokenHash, expiresAt);
+            return res.status(200).json({
+                message: "Success!",
+                token: token
+            });
         
     } catch (error) {
         console.log(error)
