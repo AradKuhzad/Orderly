@@ -100,6 +100,11 @@ function authMiddleware(req, res, next) {
         return res.status(401).json({
             error: "Unauthorized!"
         });
+            next();
+};
+
+app.get("/profile", authMiddleware, (req, res) => {
+    res.json({
         user: req.user
     });
 });
