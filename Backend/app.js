@@ -100,6 +100,8 @@ function authMiddleware(req, res, next) {
         return res.status(401).json({
             error: "Unauthorized!"
         });
+                error: "Invalid token format!"
+            })
         }
         const tokenValue = parts[1];
         
