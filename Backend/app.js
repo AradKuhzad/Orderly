@@ -100,6 +100,11 @@ function authMiddleware(req, res, next) {
         return res.status(401).json({
             error: "Unauthorized!"
         });
+            if (!session) {
+                return res.status(401).json({
+                    error: "Unauthorized!"
+                })
+            }
 
             if (Date.parse(session.expires_at) <= Date.now()) {
                 return res.status(401).json({
