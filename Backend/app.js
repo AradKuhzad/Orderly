@@ -73,7 +73,9 @@ app.post("/login", async (req, res) => {
 
         const token = randomBytes(32).toString("hex");
         const tokenHash = createHash("sha256").update(token).digest("hex");
-        const expireAt = new Data(Date.now() + 14 * 24 * 60 * 60 * 1000).toISOString();
+        const expiresAt = new Date(Date.now() + 14 * 24 * 60 * 60 * 1000).toISOString();
+        const sessionId = randomBytes(16).toString("hex");
+
         
     } catch (error) {
         console.log(error)
