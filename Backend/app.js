@@ -100,6 +100,11 @@ function authMiddleware(req, res, next) {
         return res.status(401).json({
             error: "Unauthorized!"
         });
+                return res.status(401).json({
+                    error: "It has expired."
+                })
+            } else {
+                const user = db.prepare(`
                     SELECT id, username, email, role FROM Users WHERE id = ?
                     `).get(session.user_id);
                     if (!user) {
