@@ -93,6 +93,9 @@ app.post("/login", async (req, res) => {
        
 });
 
+
+function authMiddleware(req, res, next) {
+
 app.listen(3000, () => {
     console.log("app is running on port 3000");
 });
