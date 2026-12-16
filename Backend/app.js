@@ -143,6 +143,10 @@ app.get("/profile", authMiddleware, (req, res) => {
         user: req.user
     });
 });
+app.get("/users", authMiddleware, managerOnly, (req, res) => {
+    const getinfoU = db.prepare(`
+        SELECT id, username, email, role FROM Users
+        `).all();
         return res.json({
             users: getinfoU 
         });
