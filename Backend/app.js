@@ -143,6 +143,14 @@ app.get("/profile", authMiddleware, (req, res) => {
         user: req.user
     });
 });
+        })
+    }
+});
+
+app.post("/orders", authMiddleware, (req, res) => {
+    const { price, product, quantity } = req.body;
+    try {
+        if (typeof product !== "string" ||
           product.trim() === "" ||
           !Number.isInteger(quantity) || quantity <= 0 ||
           !Number.isFinite(price) || price < 0) {
@@ -152,6 +160,7 @@ app.get("/profile", authMiddleware, (req, res) => {
     }
         db.prepare(`
             INSERT INTO Orders (user_id, product, quantity, price, status) 
+            VALUES (?, ?, ?, ?, 'Pending')
             `).run(req.user.id, product.trim(), quantity, price);
 
     return res.status(201).json({
