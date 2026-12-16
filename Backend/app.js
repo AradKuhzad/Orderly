@@ -143,6 +143,11 @@ app.get("/profile", authMiddleware, (req, res) => {
         user: req.user
     });
 });
+            error: "Inavlid order data!"
+        });
+    }
+        db.prepare(`
+            INSERT INTO Orders (user_id, product, quantity, price, status) 
             `).run(req.user.id, product.trim(), quantity, price);
 
     return res.status(201).json({
