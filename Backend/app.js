@@ -143,6 +143,11 @@ app.get("/profile", authMiddleware, (req, res) => {
         user: req.user
     });
 });
+        return res.json({
+            users: getinfoU 
+        });
+});
+
 app.patch("/orders/:id/status", authMiddleware, managerOnly, (req, res) => {
     
 });
