@@ -143,6 +143,10 @@ app.get("/profile", authMiddleware, (req, res) => {
         user: req.user
     });
 });
+
+function managerOnly(req, res, next) {
+    if (req.user.role !== 'manager') {
+        return res.status(403).json({
             error: "Access denied!"
         })
     }
