@@ -143,6 +143,10 @@ app.get("/profile", authMiddleware, (req, res) => {
         user: req.user
     });
 });
+app.patch("/orders/:id/status", authMiddleware, managerOnly, (req, res) => {
+    
+});
+
 
 app.listen(3000, () => {
     console.log("app is running on port 3000");
