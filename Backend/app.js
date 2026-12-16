@@ -143,6 +143,10 @@ app.get("/profile", authMiddleware, (req, res) => {
         user: req.user
     });
 });
+            `).run(req.user.id, product.trim(), quantity, price);
+
+    return res.status(201).json({
+        message: "Order created successfully!"
     })
     } catch(error) {
         console.error(error);
