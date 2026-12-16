@@ -143,6 +143,10 @@ app.get("/profile", authMiddleware, (req, res) => {
         user: req.user
     });
 });
+
+app.get("/orders", authMiddleware, (req, res) => {
+    try {
+        const orders = db.prepare(`
         SELECT id, product, quantity, price, status, created_at 
         FROM Orders WHERE user_id = ?
         `).all(req.user.id);
