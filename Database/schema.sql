@@ -13,7 +13,7 @@ CREATE TABLE IF NOT EXISTS Orders (
     product TEXT NOT NULL,
     quantity INTEGER NOT NULL DEFAULT 1 CHECK (quantity > 0),
     price INTEGER NOT NULL CHECK (price >= 0),
-    status TEXT NOT NULL
+    status TEXT NOT NULL DEFAULT 'Pending'
     CHECK (status IN ('Pending', 'Processing', 'Delivered', 'Cancelled')),
     created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
