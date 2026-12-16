@@ -143,6 +143,10 @@ app.get("/profile", authMiddleware, (req, res) => {
         user: req.user
     });
 });
+          product.trim() === "" ||
+          !Number.isInteger(quantity) || quantity <= 0 ||
+          !Number.isFinite(price) || price < 0) {
+            return res.status(400).json({
             error: "Inavlid order data!"
         });
     }
