@@ -143,6 +143,12 @@ app.get("/profile", authMiddleware, (req, res) => {
         user: req.user
     });
 });
+            error: "Internal server error!"
+        });
+    }
+    
+});
+
 
 function managerOnly(req, res, next) {
     if (req.user.role !== 'manager') {
