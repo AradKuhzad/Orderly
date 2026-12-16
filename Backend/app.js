@@ -143,6 +143,10 @@ app.get("/profile", authMiddleware, (req, res) => {
         user: req.user
     });
 });
+    } catch(error) {
+        console.error(error);
+        res.status(500).json({
+            error: "Unauthorized"
         })
     }
 });
