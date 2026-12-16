@@ -143,6 +143,13 @@ app.get("/profile", authMiddleware, (req, res) => {
         user: req.user
     });
 });
+            error: "Access denied!"
+        })
+    }
+    next();
+}
+
+
 app.get("/users", authMiddleware, managerOnly, (req, res) => {
     const getinfoU = db.prepare(`
         SELECT id, username, email, role FROM Users
