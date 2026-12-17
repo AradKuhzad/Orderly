@@ -35,6 +35,13 @@ function ShowOrder() {
         if (found && (status === "All" || Order.status === status)) {
             const row = document.createElement("tr");
 
+                product,
+                quantity,
+                price
+            })
+        });
+
+        message.textContent = "Order created successfully!";
 
         form.reset();
         form.classList.add("hidden");
