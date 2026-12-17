@@ -3,34 +3,12 @@ const form = document.getElementById("orderForm");
 const message = document.getElementById("message");
 
 const API = "http://localhost:3000";
+
 let Orders = [];
+let currentUser = null;
 
-const DefualtOrder = [
-    {
-        Id: 1001,
-        customer: "Arad",
-        product: "Laptop",
-        quantity: 1,
-        price: "1000$",
-        status: "Processing",
-        date: "24-12-2024"
-    }
-];
+const token = localStorage.getItem("token");
 
-/*
-async function loadOrders() {
-    try {
-        //const response = await fetch("")
-        if (!response.ok) {
-            throw new Error("faild tp load Orders!")
-        }
-        const data = await response.json();
-        if (!Array.isArray(data)) {
-            throw new Error("Invalid JSON format")
-        }
-    } catch(error) {
-
-    }
     ShowOrder();
 }
 */
