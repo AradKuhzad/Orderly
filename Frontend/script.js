@@ -35,6 +35,12 @@ function ShowOrder() {
         if (found && (status === "All" || Order.status === status)) {
             const row = document.createElement("tr");
 
+    const price = Number(document.getElementById("price").value);
+
+    try {
+        await apiRequest("/orders", {
+            method: "POST",
+            body: JSON.stringify({
                 product,
                 quantity,
                 price
