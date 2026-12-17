@@ -36,6 +36,12 @@ function ShowOrder() {
             const row = document.createElement("tr");
 
 
+    } catch (error) {
+        message.textContent = error.message;
+    }
+});
+
+
 document.getElementById("search")
     .addEventListener("input", ShowOrder);
 
