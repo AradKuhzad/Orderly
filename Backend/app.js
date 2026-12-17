@@ -236,7 +236,10 @@ app.get("/users", authMiddleware, managerOnly, (req, res) => {
         `).all();
         return res.json({
             users: getinfoU 
-        });
+        console.log(error)
+        res.status(500).json({
+            error: "Internal server error!"
+        })
 });
 
 app.patch("/orders/:id/status", authMiddleware, managerOnly, (req, res) => {
