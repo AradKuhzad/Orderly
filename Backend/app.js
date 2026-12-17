@@ -231,7 +231,8 @@ function managerOnly(req, res, next) {
 
 
 app.get("/users", authMiddleware, managerOnly, (req, res) => {
-    const getinfoU = db.prepare(`
+    try {
+     const getinfoU = db.prepare(`
         SELECT id, username, email, role FROM Users
         `).all();
         return res.json({
