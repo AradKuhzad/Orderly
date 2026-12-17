@@ -240,6 +240,10 @@ app.get("/users", authMiddleware, managerOnly, (req, res) => {
 });
 
 app.patch("/orders/:id/status", authMiddleware, managerOnly, (req, res) => {
+        WHERE id = ?
+        `).run(status, orderId);
+
+        if (result.changes === 0) {
             return res.status(404).json({
                 error: "Not Found!"
             });
