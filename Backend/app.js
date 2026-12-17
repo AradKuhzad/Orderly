@@ -240,6 +240,9 @@ app.get("/users", authMiddleware, managerOnly, (req, res) => {
 });
 
 app.patch("/orders/:id/status", authMiddleware, managerOnly, (req, res) => {
+        return res.status(200).json({
+            message: "Successed!"
+        }); 
 
     } catch (error) {
         console.error(error);
