@@ -240,6 +240,10 @@ app.get("/users", authMiddleware, managerOnly, (req, res) => {
 });
 
 app.patch("/orders/:id/status", authMiddleware, managerOnly, (req, res) => {
+
+        const result = db.prepare(`
+        UPDATE Orders 
+        SET status = ?
         WHERE id = ?
         `).run(status, orderId);
 
