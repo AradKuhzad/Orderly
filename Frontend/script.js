@@ -17,6 +17,12 @@ async function apiRequest(url, options = {}) {
             ...options.headers
         }
 
+
+async function loadOrders() {
+    const data = await apiRequest("/orders");
+
+    Orders = data.orders;
+
     ShowOrder();
 }
 */
