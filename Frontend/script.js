@@ -35,6 +35,15 @@ function ShowOrder() {
         if (found && (status === "All" || Order.status === status)) {
             const row = document.createElement("tr");
 
+document.getElementById("sort")
+    .addEventListener("change", ShowOrder);
+
+document.getElementById("logout-form").addEventListener("click", () => {
+    localStorage.removeItem("token");
+    window.location.href = "login.html";
+});
+
+
 async function init() {
     if (!token) {
         window.location.href = "login.html";
