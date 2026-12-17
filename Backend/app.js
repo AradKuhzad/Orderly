@@ -240,6 +240,9 @@ app.get("/users", authMiddleware, managerOnly, (req, res) => {
 });
 
 app.patch("/orders/:id/status", authMiddleware, managerOnly, (req, res) => {
+
+    } catch (error) {
+        console.error(error);
         res.status(500).json({
             error: "Internal server error!"
         })
