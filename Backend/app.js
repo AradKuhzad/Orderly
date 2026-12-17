@@ -240,6 +240,11 @@ app.get("/users", authMiddleware, managerOnly, (req, res) => {
 });
 
 app.patch("/orders/:id/status", authMiddleware, managerOnly, (req, res) => {
+            return res.status(404).json({
+                error: "Not Found!"
+            });
+        };
+
         return res.status(200).json({
             message: "Successed!"
         }); 
