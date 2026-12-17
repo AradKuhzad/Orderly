@@ -23,8 +23,6 @@
 ### 🧑‍💼 Manager
 - Access the manager dashboard
 - View and manage registered users
-- Manage user roles
-- Monitor order information
 
 ## 🛠️ Tech Stack
 
