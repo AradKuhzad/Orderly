@@ -15,6 +15,9 @@ async function apiRequest(url, options = {}) {
             "Content-Type": "application/json",
             Authorization: `Bearer ${token}`,
             ...options.headers
+        }
+    });
+
     const data = await response.json();
 
     if (response.status === 401) {
