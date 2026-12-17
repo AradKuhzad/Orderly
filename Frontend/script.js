@@ -35,23 +35,18 @@ function ShowOrder() {
         if (found && (status === "All" || Order.status === status)) {
             const row = document.createElement("tr");
 
-            row.innerHTML = `
-            <td>${Order.Id}</td>
-            <td>${Order.customer}</td>
-            <td>${Order.product}</td>
-            <td>${Order.quantity}</td>
-            <td>${Order.price}</td>
-            <td>${Order.date}</td>
-            <td>
-            <button type="button" onclick="editOrder(${Order.Id})">
-            Edit
-            </button> 
-            </td>
-            `;
+async function init() {
+    if (!token) {
+        window.location.href = "login.html";
+        return;
+    }
 
-            table.appendChild(row);
-        }
-
+    try {
+        await loadProfile();
+        await loadOrders();
+    } catch (error) {
+        message.textContent = error.message;
     }
 }
 
+init();
