@@ -35,6 +35,13 @@ function ShowOrder() {
         if (found && (status === "All" || Order.status === status)) {
             const row = document.createElement("tr");
 
+            order.product,
+            order.quantity,
+            order.price,
+            order.status,
+            order.created_at
+        ];
+
         for (const value of values) {
             const cell = document.createElement("td");
             cell.textContent = value;
