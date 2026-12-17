@@ -25,16 +25,14 @@ async function apiRequest(url, options = {}) {
 function ShowOrder() {
     table.innerHTML = "";
 
-    let text = document.getElementById("search").value.toLowerCase();
-    let status = document.getElementById("filter").value;
-    
-    for (let i = 0; i < Orders.length; i++) {
-        const Order = Orders[i];
+    }
 
-        const found = Order.customer.toLowerCase().includes(text)
-        if (found && (status === "All" || Order.status === status)) {
-            const row = document.createElement("tr");
+    for (const order of filteredOrders) {
+        const row = document.createElement("tr");
 
+        const values = [
+            order.id,
+            currentUser.username,
             order.product,
             order.quantity,
             order.price,
