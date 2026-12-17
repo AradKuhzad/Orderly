@@ -8,6 +8,7 @@ let Orders = [];
 let currentUser = null;
 
 const token = localStorage.getItem("token");
+
 async function apiRequest(url, options = {}) {
     const response = await fetch(`${API}${url}`, {
         ...options,
@@ -51,7 +52,6 @@ async function loadOrders() {
 
     ShowOrder();
 }
-*/
 
 
 function ShowOrder() {
