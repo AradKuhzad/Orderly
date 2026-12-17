@@ -25,6 +25,10 @@ async function apiRequest(url, options = {}) {
 function ShowOrder() {
     table.innerHTML = "";
 
+    if (sort === "date") {
+        filteredOrders.sort((a, b) =>
+            new Date(b.created_at) - new Date(a.created_at)
+        );
     }
 
     for (const order of filteredOrders) {
