@@ -123,6 +123,9 @@ function authMiddleware(req, res, next) {
         const tokenValue = parts[1];
         
         const tokenHash = createHash("sha256").update(tokenValue).digest("hex");
+        console.log("ALL HASHES:", db.prepare(
+            "SELECT token_hash FROM Sessions"
+        ).all());
 
         const session = db.prepare(`
             SELECT * FROM Sessions WHERE token_hash = ?
