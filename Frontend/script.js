@@ -12,6 +12,10 @@ async function apiRequest(url, options = {}) {
     const response = await fetch(`${API}${url}`, {
         ...options,
         headers: {
+            "Content-Type": "application/json",
+            Authorization: `Bearer ${token}`,
+            ...options.headers
+        }
 
     ShowOrder();
 }
