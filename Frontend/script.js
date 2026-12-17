@@ -36,6 +36,12 @@ function ShowOrder() {
             const row = document.createElement("tr");
 
 
+
+document.getElementById("addbtn").addEventListener("click", () => {
+    form.classList.remove("hidden");
+});
+
+
 document.getElementById("cancelBtn").addEventListener("click", () => {
     form.classList.add("hidden");
     form.reset();
