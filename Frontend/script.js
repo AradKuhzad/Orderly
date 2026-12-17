@@ -35,6 +35,15 @@ function ShowOrder() {
         if (found && (status === "All" || Order.status === status)) {
             const row = document.createElement("tr");
 
+        for (const value of values) {
+            const cell = document.createElement("td");
+            cell.textContent = value;
+            row.appendChild(cell);
+        }
+
+        table.appendChild(row);
+    }
+}
 
 
 document.getElementById("addbtn").addEventListener("click", () => {
