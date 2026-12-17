@@ -185,7 +185,7 @@ app.get("/orders", authMiddleware, (req, res) => {
     } catch(error) {
         console.error(error);
         res.status(500).json({
-            error: "Unauthorized"
+            error: "Internal server error!"
         })
     }
 });
