@@ -15,7 +15,13 @@ async function apiRequest(url, options = {}) {
             "Content-Type": "application/json",
             Authorization: `Bearer ${token}`,
             ...options.headers
-        }
+    const data = await apiRequest("/profile");
+
+    currentUser = data.user;
+
+    document.getElementById("profile").textContent =
+        currentUser.username;
+}
 
 
 async function loadOrders() {
