@@ -36,6 +36,11 @@ function ShowOrder() {
             const row = document.createElement("tr");
 
 
+        form.reset();
+        form.classList.add("hidden");
+
+        await loadOrders();
+
     } catch (error) {
         message.textContent = error.message;
     }
