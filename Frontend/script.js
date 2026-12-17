@@ -15,6 +15,12 @@ async function apiRequest(url, options = {}) {
             "Content-Type": "application/json",
             Authorization: `Bearer ${token}`,
             ...options.headers
+    const data = await response.json();
+
+    if (response.status === 401) {
+        localStorage.removeItem("token");
+        window.location.href = "login.html";
+        throw new Error("Unauthorized");
     }
 
     if (!response.ok) {
