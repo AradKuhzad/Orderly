@@ -35,10 +35,18 @@ function ShowOrder() {
         if (found && (status === "All" || Order.status === status)) {
             const row = document.createElement("tr");
 
+
+document.getElementById("cancelBtn").addEventListener("click", () => {
+    form.classList.add("hidden");
+    form.reset();
+});
+
+
 form.addEventListener("submit", async (event) => {
     event.preventDefault();
 
     const product = document.getElementById("product").value.trim();
+    const quantity = Number(document.getElementById("quantity").value);
     const price = Number(document.getElementById("price").value);
 
     try {
