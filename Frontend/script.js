@@ -35,6 +35,14 @@ function ShowOrder() {
         if (found && (status === "All" || Order.status === status)) {
             const row = document.createElement("tr");
 
+
+document.getElementById("search")
+    .addEventListener("input", ShowOrder);
+
+    
+document.getElementById("filter")
+    .addEventListener("change", ShowOrder);
+
 document.getElementById("sort")
     .addEventListener("change", ShowOrder);
 
