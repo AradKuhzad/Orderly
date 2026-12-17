@@ -240,6 +240,10 @@ app.get("/users", authMiddleware, managerOnly, (req, res) => {
 });
 
 app.patch("/orders/:id/status", authMiddleware, managerOnly, (req, res) => {
+    try {
+    const validStatuses = ['Pending', 'Processing', 'Delivered', 'Cancelled']; 
+
+    if (!Number.isInteger(orderId) || orderId <= 0) {
             error: "Invalid order ID!"
         });
     }
