@@ -240,6 +240,10 @@ app.get("/users", authMiddleware, managerOnly, (req, res) => {
 });
 
 app.patch("/orders/:id/status", authMiddleware, managerOnly, (req, res) => {
+        return res.status(400).json({
+            error: "Invalid Status!"
+        });
+    };
 
         const result = db.prepare(`
         UPDATE Orders 
