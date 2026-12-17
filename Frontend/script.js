@@ -1,7 +1,8 @@
-const table = document.getElementById('orderTable');
-const form = document.getElementById('orderForm');
+const table = document.getElementById("ordersTable");
+const form = document.getElementById("orderForm");
+const message = document.getElementById("message");
 
-let editId = null;
+const API = "http://localhost:3000";
 let Orders = [];
 
 const DefualtOrder = [
