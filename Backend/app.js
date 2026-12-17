@@ -240,6 +240,11 @@ app.get("/users", authMiddleware, managerOnly, (req, res) => {
 });
 
 app.patch("/orders/:id/status", authMiddleware, managerOnly, (req, res) => {
+            error: "Invalid order ID!"
+        });
+    }
+
+    if (!validStatuses.includes(status)) {
         return res.status(400).json({
             error: "Invalid Status!"
         });
