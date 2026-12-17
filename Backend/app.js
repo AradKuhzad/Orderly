@@ -123,6 +123,7 @@ function authMiddleware(req, res, next) {
         const tokenValue = parts[1];
         
         const tokenHash = createHash("sha256").update(tokenValue).digest("hex");
+        console.log("SESSION COUNT:", db.prepare(
             "SELECT COUNT(*) AS total FROM Sessions"
         ).get());
 
@@ -133,6 +134,9 @@ function authMiddleware(req, res, next) {
         const session = db.prepare(`
             SELECT * FROM Sessions WHERE token_hash = ?
             `).get(tokenHash);
+
+            console.log("SESSION:", session);
+
             if (!session) {
                 return res.status(401).json({
                     error: "Unauthorized!"
