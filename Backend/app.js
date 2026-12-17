@@ -7,6 +7,12 @@ app.use(express.json());
 
 const scryptAsync = promisify(scrypt);
 
+    if (req.method === "OPTIONS") {
+        return res.sendStatus(204);
+    }
+
+    next();
+
 app.post("/register", async (req, res) => {
     const { email, username, password } = req.body;
     if (!email || !username || !password) {
