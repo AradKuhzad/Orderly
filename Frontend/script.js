@@ -24,6 +24,16 @@ async function apiRequest(url, options = {}) {
 
 function ShowOrder() {
     table.innerHTML = "";
+    let filteredOrders = Orders.filter(order => {
+        const found = order.product.toLowerCase().includes(search);
+
+        return found &&
+            (status === "All" || order.status === status);
+    });
+
+    if (sort === "price") {
+        filteredOrders.sort((a, b) => a.price - b.price);
+    }
 
     if (sort === "date") {
         filteredOrders.sort((a, b) =>
