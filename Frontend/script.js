@@ -24,6 +24,13 @@ async function apiRequest(url, options = {}) {
 
 function ShowOrder() {
     table.innerHTML = "";
+
+    const search = document.getElementById("search")
+        .value.toLowerCase();
+
+    const status = document.getElementById("filter").value;
+    const sort = document.getElementById("sort").value;
+
     let filteredOrders = Orders.filter(order => {
         const found = order.product.toLowerCase().includes(search);
 
