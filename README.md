@@ -43,9 +43,3 @@
 - Authentication and authorization
 - Role-based access restrictions
 - Protected routes
-
-## 📌 Project Status
-
-🚧 **Under Development**
-
-This project is being built as a hands-on full-stack development experience, focusing on backend development, database design, authentication, and access control.
