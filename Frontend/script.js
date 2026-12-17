@@ -15,6 +15,11 @@ async function apiRequest(url, options = {}) {
             "Content-Type": "application/json",
             Authorization: `Bearer ${token}`,
             ...options.headers
+    }
+
+    if (!response.ok) {
+        throw new Error(data.error || "Request failed");
+    }
 
     return data;
 }
