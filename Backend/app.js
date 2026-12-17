@@ -18,6 +18,7 @@ app.use((req, res, next) => {
     }
 
     next();
+});
 
 app.post("/register", async (req, res) => {
     const { email, username, password } = req.body;
