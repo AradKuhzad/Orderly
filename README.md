@@ -23,8 +23,6 @@
 ### 🧑‍💼 Manager
 - Access the manager dashboard
 - View and manage registered users
-- Manage user roles
-- Monitor order information
 
 ## 🛠️ Tech Stack
 
@@ -43,9 +41,3 @@
 - Authentication and authorization
 - Role-based access restrictions
 - Protected routes
-
-## 📌 Project Status
-
-🚧 **Under Development**
-
-This project is being built as a hands-on full-stack development experience, focusing on backend development, database design, authentication, and access control.
